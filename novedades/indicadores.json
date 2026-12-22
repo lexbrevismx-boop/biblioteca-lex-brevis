@@ -1,0 +1,7 @@
+[
+ {"k":"smg","n":"Salario mínimo general","u":"diario","v":315.04,"desde":"2026-01-01","fuente":"Comisión Nacional de los Salarios Mínimos"},
+ {"k":"smg","n":"Salario mínimo general","u":"diario","v":348.12,"desde":"2027-01-01","fuente":"Diario Oficial de la Federación, 21 de diciembre de 2026","url":"https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026"},
+ {"k":"smf","n":"Salario mínimo en la Zona Libre de la Frontera Norte","u":"diario","v":440.87,"desde":"2026-01-01","fuente":"Comisión Nacional de los Salarios Mínimos"},
+ {"k":"smf","n":"Salario mínimo en la Zona Libre de la Frontera Norte","u":"diario","v":462.91,"desde":"2027-01-01","fuente":"Diario Oficial de la Federación, 21 de diciembre de 2026","url":"https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026"},
+ {"k":"uma","n":"Unidad de Medida y Actualización","u":"diario","v":117.31,"mes":3566.22,"anio":42794.64,"desde":"2026-02-01","fuente":"Instituto Nacional de Estadística y Geografía; Diario Oficial de la Federación, 9 de enero de 2026","url":"https://www.inegi.org.mx/temas/uma/"}
+]
