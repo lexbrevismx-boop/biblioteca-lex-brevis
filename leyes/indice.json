@@ -1,0 +1,500 @@
+[
+ {
+  "clave": "cc-aguascalientes",
+  "nombre": "Código Civil del Estado de Aguascalientes",
+  "reforma": "2026-09-21",
+  "articulos": 2983
+ },
+ {
+  "clave": "cc-baja-california-sur",
+  "nombre": "Código Civil para el Estado Libre y Soberano de Baja California Sur",
+  "reforma": "2026-09-08",
+  "articulos": 3021
+ },
+ {
+  "clave": "cc-baja-california",
+  "nombre": "Código Civil para el Estado de Baja California",
+  "reforma": "2026-06-05",
+  "articulos": 2938
+ },
+ {
+  "clave": "cc-campeche",
+  "nombre": "Código Civil del Estado de Campeche",
+  "reforma": "2026-07-22",
+  "articulos": 2993
+ },
+ {
+  "clave": "cc-chiapas",
+  "nombre": "Código Civil para el Estado de Chiapas",
+  "reforma": "2026-07-28",
+  "articulos": 3076
+ },
+ {
+  "clave": "cc-chihuahua",
+  "nombre": "Código Civil del Estado de Chihuahua",
+  "reforma": "2024-08-24",
+  "articulos": 2957
+ },
+ {
+  "clave": "cc-ciudad-de-mexico",
+  "nombre": "Código Civil para el Distrito Federal",
+  "reforma": "2026-08-20",
+  "articulos": 3190
+ },
+ {
+  "clave": "cc-coahuila",
+  "nombre": "Código Civil para el Estado de Coahuila de Zaragoza",
+  "reforma": "2026-04-10",
+  "articulos": 3738
+ },
+ {
+  "clave": "cc-colima",
+  "nombre": "Código Civil para el Estado de Colima",
+  "reforma": "2025-05-17",
+  "articulos": 3056
+ },
+ {
+  "clave": "cc-durango",
+  "nombre": "Código Civil del Estado de Durango",
+  "reforma": "2026-06-07",
+  "articulos": 2966
+ },
+ {
+  "clave": "cc-estado-de-mexico",
+  "nombre": "Código Civil del Estado de México",
+  "reforma": "2026-06-16",
+  "articulos": 2372
+ },
+ {
+  "clave": "cc-guanajuato",
+  "nombre": "Código Civil para el Estado de Guanajuato",
+  "reforma": "2025-12-18",
+  "articulos": 3105
+ },
+ {
+  "clave": "cc-guerrero",
+  "nombre": "Código Civil del Estado Libre y Soberano de Guerrero",
+  "reforma": "2026-04-07",
+  "articulos": 2964
+ },
+ {
+  "clave": "cc-hidalgo",
+  "nombre": "Código Civil para el Estado de Hidalgo",
+  "reforma": "2025-08-22",
+  "articulos": 3052
+ },
+ {
+  "clave": "cc-jalisco",
+  "nombre": "Código Civil del Estado de Jalisco",
+  "reforma": "2026-06-18",
+  "articulos": 3212
+ },
+ {
+  "clave": "cc-michoacan",
+  "nombre": "Código Civil para el Estado de Michoacán de Ocampo",
+  "reforma": "2026-04-27",
+  "articulos": 2191
+ },
+ {
+  "clave": "cc-morelos",
+  "nombre": "Código Civil para el Estado Libre y Soberano de Morelos",
+  "reforma": "2026-05-13",
+  "articulos": 1580
+ },
+ {
+  "clave": "cc-nayarit",
+  "nombre": "Código Civil para el Estado de Nayarit",
+  "reforma": "2025-12-17",
+  "articulos": 2964
+ },
+ {
+  "clave": "cc-nuevo-leon",
+  "nombre": "Código Civil para el Estado de Nuevo León",
+  "reforma": "2026-06-26",
+  "articulos": 3040
+ },
+ {
+  "clave": "cc-oaxaca",
+  "nombre": "Código Civil para el Estado de Oaxaca",
+  "reforma": "2026-08-01",
+  "articulos": 2977
+ },
+ {
+  "clave": "cc-puebla",
+  "nombre": "Código Civil para el Estado Libre y Soberano de Puebla",
+  "reforma": "2025-10-17",
+  "articulos": 3278
+ },
+ {
+  "clave": "cc-queretaro",
+  "nombre": "Código Civil del Estado de Querétaro",
+  "reforma": "2025-03-07",
+  "articulos": 2947
+ },
+ {
+  "clave": "cc-quintana-roo",
+  "nombre": "Código Civil para el Estado de Quintana Roo",
+  "reforma": "2026-09-07",
+  "articulos": 3249
+ },
+ {
+  "clave": "cc-san-luis-potosi",
+  "nombre": "Código Civil para el Estado de San Luis Potosí",
+  "reforma": "2026-03-17",
+  "articulos": 2932
+ },
+ {
+  "clave": "cc-sinaloa",
+  "nombre": "Código Civil para el Estado de Sinaloa",
+  "reforma": "2022-03-11",
+  "articulos": 1827
+ },
+ {
+  "clave": "cc-sonora",
+  "nombre": "Código Civil para el Estado de Sonora",
+  "reforma": "2021-05-14",
+  "articulos": 3507
+ },
+ {
+  "clave": "cc-tabasco",
+  "nombre": "Código Civil para el Estado de Tabasco",
+  "reforma": "2026-09-02",
+  "articulos": 3298
+ },
+ {
+  "clave": "cc-tamaulipas",
+  "nombre": "Código Civil para el Estado de Tamaulipas",
+  "reforma": "2026-03-30",
+  "articulos": 2890
+ },
+ {
+  "clave": "cc-tlaxcala",
+  "nombre": "Código Civil para el Estado Libre y Soberano de Tlaxcala",
+  "reforma": "2024-06-18",
+  "articulos": 3139
+ },
+ {
+  "clave": "cc-veracruz",
+  "nombre": "Código Civil para el Estado de Veracruz de Ignacio de la Llave",
+  "reforma": "2025-10-08",
+  "articulos": 2661
+ },
+ {
+  "clave": "cc-yucatan",
+  "nombre": "Código Civil del Estado de Yucatán",
+  "reforma": "2022-06-07",
+  "articulos": 2676
+ },
+ {
+  "clave": "cc-zacatecas",
+  "nombre": "Código Civil del Estado de Zacatecas",
+  "reforma": "2026-07-18",
+  "articulos": 2549
+ },
+ {
+  "clave": "cf-coahuila",
+  "nombre": "Ley para la Familia de Coahuila de Zaragoza",
+  "reforma": "2024-01-30",
+  "articulos": 655
+ },
+ {
+  "clave": "cf-hidalgo",
+  "nombre": "Ley para la Familia del Estado de Hidalgo",
+  "reforma": "2026-08-28",
+  "articulos": 497
+ },
+ {
+  "clave": "cf-michoacan",
+  "nombre": "Código Familiar para el Estado de Michoacán de Ocampo",
+  "reforma": "2026-05-04",
+  "articulos": 1247
+ },
+ {
+  "clave": "cf-morelos",
+  "nombre": "Código Familiar para el Estado Libre y Soberano de Morelos",
+  "reforma": "2026-07-22",
+  "articulos": 736
+ },
+ {
+  "clave": "cf-san-luis-potosi",
+  "nombre": "Código Familiar para el Estado de San Luis Potosí",
+  "reforma": "2026-05-20",
+  "articulos": 564
+ },
+ {
+  "clave": "cf-sinaloa",
+  "nombre": "Código Familiar del Estado de Sinaloa",
+  "reforma": "2026-09-04",
+  "articulos": 1212
+ },
+ {
+  "clave": "cf-sonora",
+  "nombre": "Código de Familia para el Estado de Sonora",
+  "reforma": "2026-01-26",
+  "articulos": 567
+ },
+ {
+  "clave": "cf-yucatan",
+  "nombre": "Código de Familia para el Estado de Yucatán",
+  "reforma": "2024-07-31",
+  "articulos": 926
+ },
+ {
+  "clave": "cf-zacatecas",
+  "nombre": "Código Familiar del Estado de Zacatecas",
+  "reforma": "2026-08-22",
+  "articulos": 748
+ },
+ {
+  "clave": "cnpcf",
+  "nombre": "Código Nacional de Procedimientos Civiles y Familiares",
+  "reforma": "2026-01-15",
+  "articulos": 1191
+ },
+ {
+  "clave": "cpc-aguascalientes",
+  "nombre": "Código de Procedimientos Civiles del Estado de Aguascalientes",
+  "reforma": "2018-11-12",
+  "articulos": 917
+ },
+ {
+  "clave": "cpc-baja-california-sur",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Baja California Sur",
+  "reforma": "2025-04-30",
+  "articulos": 1007
+ },
+ {
+  "clave": "cpc-baja-california",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Baja California",
+  "reforma": "2018-11-30",
+  "articulos": 1012
+ },
+ {
+  "clave": "cpc-campeche",
+  "nombre": "Código de Procedimientos Civiles del Estado de Campeche",
+  "reforma": "2016-03-31",
+  "articulos": 1493
+ },
+ {
+  "clave": "cpc-chiapas",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Chiapas",
+  "reforma": "2019-01-23",
+  "articulos": 1028
+ },
+ {
+  "clave": "cpc-chihuahua",
+  "nombre": "Código de Procedimientos Civiles del Estado de Chihuahua",
+  "reforma": "2017-02-22",
+  "articulos": 671
+ },
+ {
+  "clave": "cpc-ciudad-de-mexico",
+  "nombre": "Código de Procedimientos Civiles para el Distrito Federal",
+  "reforma": "2018-07-18",
+  "articulos": 1073
+ },
+ {
+  "clave": "cpc-coahuila",
+  "nombre": "Código Procesal Civil para el Estado de Coahuila de Zaragoza",
+  "reforma": "2019-10-18",
+  "articulos": 1219
+ },
+ {
+  "clave": "cpc-colima",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Colima",
+  "reforma": "2021-07-17",
+  "articulos": 1107
+ },
+ {
+  "clave": "cpc-durango",
+  "nombre": "Código de Procedimientos Civiles del Estado de Durango",
+  "reforma": "2018-05-31",
+  "articulos": 1022
+ },
+ {
+  "clave": "cpc-estado-de-mexico",
+  "nombre": "Código de Procedimientos Civiles del Estado de México",
+  "reforma": "2021-05-14",
+  "articulos": 1066
+ },
+ {
+  "clave": "cpc-guanajuato",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Guanajuato",
+  "reforma": "2026-07-03",
+  "articulos": 942
+ },
+ {
+  "clave": "cpc-guerrero",
+  "nombre": "Código Procesal Civil del Estado Libre y Soberano de Guerrero",
+  "reforma": "2022-12-30",
+  "articulos": 799
+ },
+ {
+  "clave": "cpc-hidalgo",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Hidalgo",
+  "reforma": "2017-06-26",
+  "articulos": 928
+ },
+ {
+  "clave": "cpc-jalisco",
+  "nombre": "Código de Procedimientos Civiles del Estado de Jalisco",
+  "reforma": "2023-09-05",
+  "articulos": 1166
+ },
+ {
+  "clave": "cpc-michoacan",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Michoacán de Ocampo",
+  "reforma": "2022-09-26",
+  "articulos": 1188
+ },
+ {
+  "clave": "cpc-morelos",
+  "nombre": "Código Procesal Civil para el Estado Libre y Soberano de Morelos",
+  "reforma": "2024-09-04",
+  "articulos": 805
+ },
+ {
+  "clave": "cpc-nayarit",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Nayarit",
+  "reforma": "2022-06-13",
+  "articulos": 684
+ },
+ {
+  "clave": "cpc-nuevo-leon",
+  "nombre": "Código de Procedimientos Civiles del Estado de Nuevo León",
+  "reforma": "2022-06-10",
+  "articulos": 1164
+ },
+ {
+  "clave": "cpc-oaxaca",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Oaxaca",
+  "reforma": "2021-03-13",
+  "articulos": 1013
+ },
+ {
+  "clave": "cpc-puebla",
+  "nombre": "Código de Procedimientos Civiles para el Estado Libre y Soberano de Puebla",
+  "reforma": "2017-12-29",
+  "articulos": 849
+ },
+ {
+  "clave": "cpc-queretaro",
+  "nombre": "Código de Procedimientos Civiles del Estado de Querétaro",
+  "reforma": "2024-09-20",
+  "articulos": 1032
+ },
+ {
+  "clave": "cpc-quintana-roo",
+  "nombre": "Código de Procedimientos Civiles para el Estado Libre y Soberano de Quintana Roo",
+  "reforma": "2019-06-14",
+  "articulos": 1111
+ },
+ {
+  "clave": "cpc-san-luis-potosi",
+  "nombre": "Código de Procedimientos Civiles para el Estado de San Luis Potosí",
+  "reforma": "2019-11-12",
+  "articulos": 1222
+ },
+ {
+  "clave": "cpc-sinaloa",
+  "nombre": "Código de Procedimientos Civiles del Estado de Sinaloa",
+  "reforma": "2016-12-28",
+  "articulos": 832
+ },
+ {
+  "clave": "cpc-sonora",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Sonora",
+  "reforma": "2018-10-01",
+  "articulos": 903
+ },
+ {
+  "clave": "cpc-tabasco",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Tabasco",
+  "reforma": "2019-10-16",
+  "articulos": 768
+ },
+ {
+  "clave": "cpc-tamaulipas",
+  "nombre": "Código de Procedimientos Civiles del Estado de Tamaulipas",
+  "reforma": "2017-12-18",
+  "articulos": 976
+ },
+ {
+  "clave": "cpc-tlaxcala",
+  "nombre": "Código de Procedimientos Civiles para el Estado Libre y Soberano de Tlaxcala",
+  "reforma": "2018-09-04",
+  "articulos": 1614
+ },
+ {
+  "clave": "cpc-veracruz",
+  "nombre": "Código de Procedimientos Civiles para el Estado de Veracruz de Ignacio de la Llave",
+  "reforma": "2020-07-03",
+  "articulos": 777
+ },
+ {
+  "clave": "cpc-yucatan",
+  "nombre": "Código de Procedimientos Civiles del Estado de Yucatán",
+  "reforma": "2016-12-28",
+  "articulos": 1179
+ },
+ {
+  "clave": "cpc-zacatecas",
+  "nombre": "Código de Procedimientos Civiles del Estado de Zacatecas",
+  "reforma": "2018-02-21",
+  "articulos": 917
+ },
+ {
+  "clave": "cpeum",
+  "nombre": "Constitución Política de los Estados Unidos Mexicanos",
+  "reforma": "2026-10-07",
+  "articulos": 136
+ },
+ {
+  "clave": "cpf-chihuahua",
+  "nombre": "Código de Procedimientos Familiares del Estado de Chihuahua",
+  "reforma": "2019-01-09",
+  "articulos": 544
+ },
+ {
+  "clave": "cpf-coahuila",
+  "nombre": "Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza",
+  "reforma": "2019-10-18",
+  "articulos": 272
+ },
+ {
+  "clave": "cpf-hidalgo",
+  "nombre": "Código de Procedimientos Familiares para el Estado de Hidalgo",
+  "reforma": "2017-07-10",
+  "articulos": 607
+ },
+ {
+  "clave": "cpf-morelos",
+  "nombre": "Código Procesal Familiar para el Estado Libre y Soberano de Morelos",
+  "reforma": "2019-08-28",
+  "articulos": 694
+ },
+ {
+  "clave": "cpf-sinaloa",
+  "nombre": "Código de Procedimientos Familiares del Estado de Sinaloa",
+  "reforma": "2019-07-22",
+  "articulos": 697
+ },
+ {
+  "clave": "cpf-yucatan",
+  "nombre": "Código de Procedimientos Familiares para el Estado de Yucatán",
+  "reforma": "2016-12-28",
+  "articulos": 757
+ },
+ {
+  "clave": "lamp",
+  "nombre": "Ley de Amparo, Reglamentaria de los Artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos",
+  "reforma": "2025-10-16",
+  "articulos": 272
+ },
+ {
+  "clave": "lft",
+  "nombre": "Ley Federal del Trabajo",
+  "reforma": "2026-05-14",
+  "articulos": 1266
+ }
+]
