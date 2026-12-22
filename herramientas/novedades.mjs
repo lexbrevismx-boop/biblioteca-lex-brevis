@@ -36,7 +36,7 @@ export function reformadas(t) {
   const a = norm(t);
   if (!/^decreto/.test(a) || !ES_REFORMA.test(a)) return [];
   // «Ley … reglamentaria de los artículos … de la Constitución» no es una reforma constitucional.
-  const b = a.replace(/reglamentaria?s? de(l| la| las| los)?[^;]*?constitucion politica de los estados unidos mexicanos/g, "");
+  const b = a.replace(/reglamentaria?s? de(l| la| las| los)?[^;]*?constitucion politica de los estados unidos mexicanos/g, "").replace(/reglamentos? (interior )?de la ley[^;,]*/g, "");
   return FEDERALES.filter(([, re]) => re.test(b)).map(([c]) => c);
 }
 
